@@ -1,0 +1,66 @@
+package com.systemax.selenium.constants;
+
+public class ConstantProductDetailsPage_N24 {
+
+	public static final int Col_TestCaseName = 0;
+	public static final int Col_EmailId_UAT_USA = 1;
+	public static final int Col_Password_UAT_USA = 2;
+	public static final int Col_ItemKeys_UAT_USA = 3;
+	public static final int Col_Zipcode_UAT_USA = 4;
+	public static final int Col_FUTURE_USE1_UAT_USA = 5;
+	public static final int Col_FUTURE_USE2_UAT_USA = 6;
+	public static final int Col_EmailId_UAT_CANADA = 7;
+	public static final int Col_Password_UAT_CANADA = 8;
+	public static final int Col_ItemKeys_UAT_CANADA = 9;
+	public static final int Col_Zipcode_UAT_CANADA = 10;
+	public static final int Col_FUTURE_USE1_UAT_CANADA = 11;
+	public static final int Col_FUTURE_USE2_UAT_CANADA = 12;
+	public static final int Col_EmailId_QA_USA = 13;
+	public static final int Col_Password_QA_USA = 14;
+	public static final int Col_ItemKeys_QA_USA = 15;
+	public static final int Col_Zipcode_QA_USA = 16;
+	public static final int Col_FUTURE_USE1_QA_USA = 17;
+	public static final int Col_FUTURE_USE2_QA_USA = 18;
+	public static final int Col_EmailId_QA_CANADA = 19;
+	public static final int Col_Password_QA_CANADA = 20;
+	public static final int Col_ItemKeys_QA_CANADA = 21;
+	public static final int Col_Zipcode_QA_CANADA = 22;
+	public static final int Col_FUTURE_USE1_QA_CANADA = 23;
+	public static final int Col_FUTURE_USE2_QA_CANADA = 24;
+	public static final int Col_EmailId_PROD_USA = 25;
+	public static final int Col_Password_PROD_USA = 26;
+	public static final int Col_ItemKeys_PROD_USA = 27;
+	public static final int Col_Zipcode_PROD_USA = 28;
+	public static final int Col_FUTURE_USE1_PROD_USA = 29;
+	public static final int Col_FUTURE_USE2_PROD_USA = 30;
+	public static final int Col_EmailId_PROD_CANADA = 31;
+	public static final int Col_Password_PROD_CANADA = 32;
+	public static final int Col_ItemKeys_PROD_CANADA = 33;
+	public static final int Col_Zipcode_PROD_CANADA = 34;
+	public static final int Col_FUTURE_USE1_PROD_CANADA = 35;
+	public static final int Col_FUTURE_USE2_PROD_CANADA = 36;
+	public static final int Col_Recipent_Name = 37;
+	public static final int Col_Recipent_EmailId = 38;
+	public static final int Col_Sender_Name = 39;
+	public static final int Col_Sender_EmailId = 40;
+	public static final int Col_Invalid_EmailId = 41;
+	public static final int Col_Message = 42;
+	public static final int Col_MailSend_Conformationmsg = 43;
+	public static final int Col_Quantity = 44;
+	public static final int Col_PaymentType = 45;
+	public static final int Col_AddressType = 46;
+	public static final int Col_FirstName = 47;
+	public static final int Col_LastName = 48;
+	public static final int Col_CompanyName = 49;
+	public static final int Col_Address1 = 50;
+	public static final int Col_Address2 = 51;
+	public static final int Col_PhoneNumber = 52;
+	public static final int Col_Extension = 53;
+	public static final int Col_CardNumber = 54;
+	public static final int Col_CardHolderName = 55;
+	public static final int Col_Month = 56;
+	public static final int Col_Year = 57;
+	public static final int Col_CVC = 58;
+	public static final int Col_ActionFlag = 59;
+
+}

@@ -1,0 +1,64 @@
+package com.systemax.selenium.constants;
+
+public class ConstantProductDetailsCustomerReview_N24 {
+
+	public static final int Col_TestCaseName = 0;
+	public static final int Col_FutureUse1 = 1;
+	public static final int Col_FutureUse2 = 2;
+	public static final int Col_FutureUse3 = 3;
+	public static final int Col_EmailID_UAT_USA = 4;
+	public static final int Col_Password_UAT_USA = 5;
+	public static final int Col_ItemKeys_UAT_USA = 6;
+	public static final int Col_Rating_UAT_USA = 7;
+	public static final int Col_ReviewTittle_UAT_USA = 8;
+	public static final int Col_WriteReview_UAT_USA = 9;
+	public static final int Col_FutureUse1_UAT_USA = 10;
+	public static final int Col_FutureUse2_UAT_USA = 11;
+	public static final int Col_FutureUse3_UAT_USA = 12;
+	public static final int Col_EmailID_UAT_CANADA = 13;
+	public static final int Col_Password_UAT_CANADA = 14;
+	public static final int Col_ItemKeys_UAT_CANADA = 15;
+	public static final int Col_Rating_UAT_CANADA = 16;
+	public static final int Col_ReviewTittle_UAT_CANADA = 17;
+	public static final int Col_WriteReview_UAT_CANADA = 18;
+	public static final int Col_FutureUse1_UAT_CANADA = 19;
+	public static final int Col_FutureUse2_UAT_CANADA = 20;
+	public static final int Col_FutureUse3_UAT_CANADA = 21;
+	public static final int Col_EmailID_QA_USA = 22;
+	public static final int Col_Password_QA_USA = 23;
+	public static final int Col_ItemKeys_QA_USA = 24;
+	public static final int Col_Rating_QA_USA = 25;
+	public static final int Col_ReviewTittle_QA_USA = 26;
+	public static final int Col_WriteReview_QA_USA = 27;
+	public static final int Col_FutureUse1_QA_USA = 28;
+	public static final int Col_FutureUse2_QA_USA = 29;
+	public static final int Col_FutureUse3_QA_USA = 30;
+	public static final int Col_EmailID_QA_CANADA = 31;
+	public static final int Col_Password_QA_CANADA = 32;
+	public static final int Col_ItemKeys_QA_CANADA = 33;
+	public static final int Col_Rating_QA_CANADA = 34;
+	public static final int Col_ReviewTittle_QA_CANADA = 35;
+	public static final int Col_WriteReview_QA_CANADA = 36;
+	public static final int Col_FutureUse1_QA_CANADA = 37;
+	public static final int Col_FutureUse2_QA_CANADA = 38;
+	public static final int Col_FutureUse3_QA_CANADA = 39;
+	public static final int Col_EmailID_PROD_USA = 40;
+	public static final int Col_Password_PROD_USA = 41;
+	public static final int Col_ItemKeys_PROD_USA = 42;
+	public static final int Col_Rating_PROD_USA = 43;
+	public static final int Col_ReviewTittle_PROD_USA = 44;
+	public static final int Col_WriteReview_PROD_USA = 45;
+	public static final int Col_FutureUse1_PROD_USA = 46;
+	public static final int Col_FutureUse2_PROD_USA = 47;
+	public static final int Col_FutureUse3_PROD_USA = 48;
+	public static final int Col_EmailID_PROD_CANADA = 49;
+	public static final int Col_Password_PROD_CANADA = 50;
+	public static final int Col_ItemKeys_PROD_CANADA = 51;
+	public static final int Col_Rating_PROD_CANADA = 52;
+	public static final int Col_ReviewTittle_PROD_CANADA = 53;
+	public static final int Col_WriteReview_PROD_CANADA = 54;
+	public static final int Col_FutureUse1_PROD_CANADA = 55;
+	public static final int Col_FutureUse2_PROD_CANADA = 56;
+	public static final int Col_FutureUse3_PROD_CANADA = 57;
+
+}

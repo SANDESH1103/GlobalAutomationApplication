@@ -1,0 +1,24 @@
+Sr no,Column Name,Constant_Enums
+1,TestCaseName,public static final int Col_TestCaseName=0;
+2,SearchTypeKey,public static final int Col_SearchTypeKey=1;
+3,Futureuse1,public static final int Col_Futureuse1=2;
+4,Futureuse2,public static final int Col_Futureuse2=3;
+5,SearchKey_UAT_USA,public static final int Col_SearchKey_UAT_USA=4;
+6,Futureuse1_UAT_USA,public static final int Col_Futureuse1_UAT_USA=5;
+7,Futureuse2_UAT_USA,public static final int Col_Futureuse2_UAT_USA=6;
+8,SearchKey_UAT_CANADA,public static final int Col_SearchKey_UAT_CANADA=7;
+9,Futureuse1_UAT_CANADA,public static final int Col_Futureuse1_UAT_CANADA=8;
+10,Futureuse2_UAT_CANADA,public static final int Col_Futureuse2_UAT_CANADA=9;
+11,SearchKey_QA_USA,public static final int Col_SearchKey_QA_USA=10;
+12,Futureuse1_QA_USA,public static final int Col_Futureuse1_QA_USA=11;
+13,Futureuse2_QA_USA,public static final int Col_Futureuse2_QA_USA=12;
+14,SearchKey_QA_CANADA,public static final int Col_SearchKey_QA_CANADA=13;
+15,Futureuse1_QA_CANADA,public static final int Col_Futureuse1_QA_CANADA=14;
+16,Futureuse2_QA_CANADA,public static final int Col_Futureuse2_QA_CANADA=15;
+17,SearchKey_PROD_USA,public static final int Col_SearchKey_PROD_USA=16;
+18,Futureuse1_PROD_USA,public static final int Col_Futureuse1_PROD_USA=17;
+19,Futureuse2_PROD_USA,public static final int Col_Futureuse2_PROD_USA=18;
+20,SearchKey_PROD_CANADA,public static final int Col_SearchKey_PROD_CANADA=19;
+21,Futureuse1_PROD_CANADA,public static final int Col_Futureuse1_PROD_CANADA=20;
+22,Futureuse2_PROD_CANADA,public static final int Col_Futureuse2_PROD_CANADA=21;
+

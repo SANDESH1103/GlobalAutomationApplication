@@ -1,0 +1,51 @@
+package com.systemax.selenium.testcases;
+
+import org.testng.Reporter;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.Test;
+
+import com.systemax.selenium.action.AllCategoriesAction;
+import com.systemax.selenium.action.BaseClass;
+import com.systemax.selenium.utility.Log;
+import com.systemax.selenium.utility.Utils;
+import com.systemax.selenium.utility.WebDrFactory;
+
+public class CategoreyNavigationTestCase extends BaseClass {
+
+	static BrowserLaunch obBrowserLaunch = new BrowserLaunch();
+	/** The s test case name. */
+	private String sTestCaseName;
+
+	@Test
+	public void CategoreyNavigation() throws Throwable {
+		try {
+			sTestCaseName = Utils.getTestCaseName(this.toString());
+
+			obBrowserLaunch.Launch();
+
+			AllCategoriesAction.categoryNavigationNew();
+
+			Reporter.log(sTestCaseName + " is passed");
+		} catch (Throwable e) {
+
+			// If the exception is in between the test, bcoz of any element not
+			// found or anything, this will take a screen shot
+			Utils.takeScreenshot(getInstance().getDriver(), sTestCaseName);
+			// This will print the error log message
+			Log.error(e.getMessage());
+			// Again throwing the exception to fail the test completely in the
+			// TestNG results
+			Reporter.log("Exception is " + e.getMessage());
+			throw (e);
+
+		}
+	}
+
+	@AfterClass
+	public void tearDownCategoreyNavigationTestCase() {
+		WebDrFactory.quitDriver();
+
+		Reporter.log("The Browsers(s) has been closed successfully");
+
+	}
+}

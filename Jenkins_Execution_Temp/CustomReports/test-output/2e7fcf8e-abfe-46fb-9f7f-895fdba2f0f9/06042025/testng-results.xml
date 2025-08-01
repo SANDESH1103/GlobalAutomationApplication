@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched 1]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30343374' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30343374]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB343374<br>ItemName=> Alegacy 5764 - 13" Slotted Serving Spoon - Pkg Qty 12<br> ItemPriceOnAddedCart=> 37.92<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB343374' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as EXISTINGADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24456086]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-06-04T20:12:36 IST" name="Customized Test Suite" finished-at="2025-06-04T20:14:26 IST" duration-ms="110934">
+    <groups>
+    </groups>
+    <test started-at="2025-06-04T20:12:36 IST" name="OrderPlacement" finished-at="2025-06-04T20:14:26 IST" duration-ms="110934">
+      <class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase">
+        <test-method signature="OrderPlace_Business_CC_Existing_ShipAdd()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase@5f491e9b]" started-at="2025-06-04T20:12:36 IST" name="OrderPlace_Business_CC_Existing_ShipAdd" finished-at="2025-06-04T20:14:25 IST" duration-ms="109056" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase]]>
+            </line>
+            <line>
+              <![CDATA[Step 1: The Browser launched 1]]>
+            </line>
+            <line>
+              <![CDATA[TestCase Name is => BrowserLaunch]]>
+            </line>
+            <line>
+              <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+            </line>
+            <line>
+              <![CDATA[Opening 'CHROME'  Browser...]]>
+            </line>
+            <line>
+              <![CDATA[Browser successfully launched]]>
+            </line>
+            <line>
+              <![CDATA[Login to Site...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Processing 'Log In']]>
+            </line>
+            <line>
+              <![CDATA[Button '' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+            </line>
+            <line>
+              <![CDATA[Enter password --> ***********]]>
+            </line>
+            <line>
+              <![CDATA[Login At Login Scenario...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+            </line>
+            <line>
+              <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+            </line>
+            <line>
+              <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewCartImage' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Shopping cart is already Empty / single Item]]>
+            </line>
+            <line>
+              <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+            </line>
+            <line>
+              <![CDATA[Adding Item(s) into cart...]]>
+            </line>
+            <line>
+              <![CDATA[Entered '30343374' into 'SearchBarTextBox' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[1.Searching and adding Item =======================START> 30343374]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on 'add To Cart' Button...]]>
+            </line>
+            <line>
+              <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[#----------------------------------#]]>
+            </line>
+            <line>
+              <![CDATA[ItemKey=> WBB343374<br>ItemName=> Alegacy 5764 - 13" Slotted Serving Spoon - Pkg Qty 12<br> ItemPriceOnAddedCart=> 37.92<br>QtyOnAddedCart=>1.0]]>
+            </line>
+            <line>
+              <![CDATA[Item get added into Cart => 'WBB343374' ]]>
+            </line>
+            <line>
+              <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Final Not Found ItemList=> ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Verifying Address as EXISTINGADD]]>
+            </line>
+            <line>
+              <![CDATA[Verifying Payment Methods for CC]]>
+            </line>
+            <line>
+              <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+            </line>
+            <line>
+              <![CDATA[Entered '123' into 'MainCVC' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered '' into 'MainCVC' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Post Verifications after 'Place Order' btn click]]>
+            </line>
+            <line>
+              <![CDATA[Waiting for OrderConfimationMessage...]]>
+            </line>
+            <line>
+              <![CDATA[Order Confirmed Successfully with Order No=> 24456086]]>
+            </line>
+            <line>
+              <![CDATA[The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- OrderPlace_Business_CC_Existing_ShipAdd -->
+        <test-method is-config="true" signature="onTestFailure(org.testng.ITestResult)[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase@5f491e9b]" started-at="2025-06-04T20:14:25 IST" name="onTestFailure" finished-at="2025-06-04T20:14:26 IST" duration-ms="1841" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=OrderPlace_Business_CC_Existing_ShipAdd status=SUCCESS method=OrderPlace_Business_CC_Existing_ShipAddTestCase.OrderPlace_Business_CC_Existing_ShipAdd()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase@5f491e9b] output=TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- onTestFailure -->
+        <test-method is-config="true" signature="tearDownOrderPlace_Business_CC_Existing_ShipAddTestCase()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase@5f491e9b]" started-at="2025-06-04T20:14:26 IST" name="tearDownOrderPlace_Business_CC_Existing_ShipAddTestCase" finished-at="2025-06-04T20:14:26 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The Browsers(s) has been closed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDownOrderPlace_Business_CC_Existing_ShipAddTestCase -->
+      </class> <!-- com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase -->
+    </test> <!-- OrderPlacement -->
+  </suite> <!-- Customized Test Suite -->
+</testng-results>

@@ -1,0 +1,157 @@
+<html>
+<head>
+<title>TestNG:  OrderPlacement</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>OrderPlacement</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>1/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Jun 04 22:17:17 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>156 seconds (156866 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase.OrderPlace_Business_CC_Existing_ShipAdd()'><b>OrderPlace_Business_CC_Existing_ShipAdd</b><br>Test class: com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase<br/>
+<a href="#Output-1342317457" onClick='toggleBox("Output-1342317457", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1342317457" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1342317457">
+TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase<br/>
+Step 1: The Browser launched 1<br/>
+TestCase Name is => BrowserLaunch<br/>
+FlagEnvironment URL => https://uatgecmsus.systemax.com<br/>
+Opening 'CHROME'  Browser...<br/>
+Browser successfully launched<br/>
+Login to Site...<br/>
+Button 'LoginMyAccountCommonButton' Clicked<br/>
+Button 'PopupLoginButton' Clicked using javascript<br/>
+Processing 'Log In'<br/>
+Button '' Clicked using javascript<br/>
+Entered 'TestAutoUSBUUATRohit@yahoo.com' into 'LoginUserName' field <br/>
+Enter password --> ***********<br/>
+Login At Login Scenario...<br/>
+Button 'LoginSubmitButton' Clicked<br/>
+Executed 'Log In' with Username => TestAutoUSBUUATRohit@yahoo.com/ Passwrod  => ***********<br/>
+Deleteing 'Shopping Cart' Grid Content...<br/>
+Verifying & deleting existing 'View Cart' items...<br/>
+Button 'ViewCartImage' Clicked<br/>
+Shopping cart is already Empty / single Item<br/>
+Delete 'Shopping cart' handled Successfully...<br/>
+Adding Item(s) into cart...<br/>
+Entered '30195944' into 'SearchBarTextBox' field <br/>
+Button 'SearchBarButton' Clicked using javascript<br/>
+1.Searching and adding Item =======================START> 30195944<br/>
+ SearchResults Doesn't Contains Item. Need to add another item <br/>
+ Not Found ItemList=> ,30195944<br/>
+Entered '30343768' into 'SearchBarTextBox' field <br/>
+Button 'SearchBarButton' Clicked using javascript<br/>
+1.Searching and adding Item =======================START> 30343768<br/>
+Clicking on 'add To Cart' Button...<br/>
+Element 'ProductDetailsAddToCartButton' hovered...<br/>
+Button 'ProductDetailsAddToCartButton' Clicked using javascript<br/>
+#----------------------------------#<br/>
+ItemKey=> WBB343768<br>ItemName=> Alegacy S571 - 3/4 Qt. Mixing Bowl 6-1/2" Dia. - Pkg Qty 12<br> ItemPriceOnAddedCart=> 45.72<br>QtyOnAddedCart=>1.0<br/>
+Item get added into Cart => 'WBB343768' <br/>
+<br> Around '1' items where added into 'Shopping Cart' Successfully<br/>
+Clicking on 'CheckOut' Btn at addtoCart Sidebar<br><br/>
+Button 'ViewCartCheckOutButton' Clicked using javascript<br/>
+Final Not Found ItemList=> ,30195944<br/>
+Button 'ViewShoppingCartCheckOutButton' Clicked using javascript<br/>
+Button 'ViewShoppingCartCheckOutButton' Clicked using javascript<br/>
+Button 'ViewShoppingCartCheckOutButton' Clicked using javascript<br/>
+Verifying Address as EXISTINGADD<br/>
+Button 'AddCreditCardCloseButton' Clicked<br/>
+Verifying Payment Methods for CC<br/>
+Button 'PaymentDetailsAddNewCardLink' Clicked using javascript<br/>
+Entered '4055011111111111' into 'CreditCardNumber' field <br/>
+Entered '123' into 'CVC' field <br/>
+Entered '' into 'CVC' field <br/>
+Entered 'ParagBU  Test  58' into 'CardHolderName' field <br/>
+Button 'SameAsShipping' Clicked using javascript<br/>
+'SameAsShipping' checkBox / radioBox checked <br/>
+Selecting '06' at Listbox... <br/>
+Selecting '25' at Listbox... <br/>
+Check -> 'Set as default payment method' Checkbox<br/>
+Button 'SetAsDefaultPaymentMethod' Clicked<br/>
+Button 'AddCardButton' Clicked using javascript<br/>
+Button 'KeepThisAddressButton' Clicked using javascript<br/>
+strCardType => https://static.globalindustrial.com/site42/images/visa.png<br/>
+Entered '123' into 'MainCVC' field <br/>
+Entered '' into 'MainCVC' field <br/>
+Button 'PlaceOrderButton' Clicked<br/>
+Post Verifications after 'Place Order' btn click<br/>
+Waiting for OrderConfimationMessage...<br/>
+Order Confirmed Successfully with Order No=> 25041609<br/>
+The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>156</td>
+<td>com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase@4d9bfed</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,1856 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_ChangeFreight_Existing_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_ChangeFreight_Existing_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginPassword' field ]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30195463' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30020539' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30195463]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30020539]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB195463<br>ItemName=> Triton Products Single Rod 1/2" 30 Degree Bend, 5 pc<br> ItemPriceOnAddedCart=> 8.1<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB195463' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WB337553H<br>ItemName=> Aluminum Sign - Fire Lane Keep Clear - .080" Thick, TM47J<br> ItemPriceOnAddedCart=> 43.05<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WB337553H' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as EXISTINGADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as EXISTINGADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[Selecting freightCarrier]]>
+    </line>
+    <line>
+      <![CDATA[Selecting freightCarrier]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'freightCarrier' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'UPS CANADIAN GROUND' at Listbox ...]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'freightCarrier' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'UPS CANADIAN GROUND' at Listbox ...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ListBox' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ListBox' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ListBox' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ListBox' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'UPS CANADIAN GROUND' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'UPS CANADIAN GROUND' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'Standard shipping' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'Standard shipping' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'freightCarrier' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'FEDEX GROUND' at Listbox ...]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'freightCarrier' radio button...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ShippingMethod' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA['ShippingMethod' checkBox / radioBox checked ]]>
+    </line>
+    <line>
+      <![CDATA[Selecting 'FEDEX GROUND' at Listbox ...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ListBox' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ListBox' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ListBox' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ListBox' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'FEDEX GROUND' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'FEDEX GROUND' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entering AccountNo]]>
+    </line>
+    <line>
+      <![CDATA[Entering AccountNo]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123456789' into 'AccountNo' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entering PhoneNo]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123456789' into 'AccountNo' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entering PhoneNo]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1234567891' into 'PhoneNo' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1234567891' into 'PhoneNo' field ]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458242]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+    </line>
+    <line>
+      <![CDATA[╠═  1.  SubTestCase=> Freight carrier information message Present Status=> TRUE]]>
+    </line>
+    <line>
+      <![CDATA[╠═  2.  SubTestCase=> 'Freight carrier disclaimer message' present Status=> TRUE]]>
+    </line>
+    <line>
+      <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458243]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+    </line>
+    <line>
+      <![CDATA[╠═  1.  SubTestCase=> Freight carrier information message Present Status=> TRUE]]>
+    </line>
+    <line>
+      <![CDATA[╠═  2.  SubTestCase=> 'Freight carrier disclaimer message' present Status=> TRUE]]>
+    </line>
+    <line>
+      <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_ChangeFreight_Existing_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_ChangeFreight_Existing_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched 1]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched 1]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAutoMSUSBUQASandesh@nqmo.com' into 'LoginPassword' field ]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAutoMSUSBUQASandesh@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30214848' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30195944' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30214848]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30195944]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on Searched Item Name ]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on Searched Item Name ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchedItemName' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchedItemName' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB195944<br>ItemName=> Shepherd® Threaded Stem Soft Tread Caster - 100mm Dia. 3/8-16 x 1 Stem Gray<br> ItemPriceOnAddedCart=> 31.95<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB195944' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB2186123<br>ItemName=> Thermo Scientific Compact Digital Rocker, 7° to 13° Rocking Angle, 100-240V 50/60Hz<br> ItemPriceOnAddedCart=> 1289.0<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB2186123' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as EXISTINGADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as EXISTINGADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/visa.png]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458244]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458245]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAutoMSUSBUQASandesh@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginPassword' field ]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAutoMSUSBUQASandesh@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30195463' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '30195451' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30195463]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START> 30195451]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB195463<br>ItemName=> Triton Products Single Rod 1/2" 30 Degree Bend, 5 pc<br> ItemPriceOnAddedCart=> 8.1<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB195463' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WBB195451<br>ItemName=> Triton Products Spring Clips 1/2" To 1" Hold Range, 10 pc<br> ItemPriceOnAddedCart=> 18.0<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WBB195451' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as NEWADD]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as NEWADD]]>
+    </line>
+    <line>
+      <![CDATA[Clicking at new Address Link]]>
+    </line>
+    <line>
+      <![CDATA[Clicking at new Address Link]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AccountDetailsAddNewAddressLink' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AccountDetailsAddNewAddressLink' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entering Shipping Address values...]]>
+    </line>
+    <line>
+      <![CDATA[Entering Shipping Address values...]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Parag-TST-B-Auto-17en' into 'FirstName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Sany' into 'LastName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Parag-TST-B-Auto-1r9e' into 'FirstName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '446-546-4465' into 'PhoneNumber' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '234' into 'Extension' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Sany' into 'LastName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Systemax' into 'CompanyName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '446-546-4465' into 'PhoneNumber' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '234' into 'Extension' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Systemax' into 'CompanyName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'Zipcodefield' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '10004' into 'Zipcode' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'Zipcodefield' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '10004' into 'Zipcode' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'streetAddressLine1field' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'streetAddressLine1field' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Street2' into 'AddressLine2' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Street2' into 'AddressLine2' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'AddressDesc' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'AddressDesc' field ]]>
+    </line>
+    <line>
+      <![CDATA[Check -> 'Set as default address' Checkbox]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AddThisShippAddToMyList' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Check -> 'Set as default address' Checkbox]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SetAsDefaultAddress' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AddaddressButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AddaddressButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Page not loaded/Element By.xpath: //*[@class='formActions']//button[contains(.,'Save') or contains(.,'Add')] not loaded within5 Secounds for click]]>
+    </line>
+    <line>
+      <![CDATA[Page not loaded/Element By.xpath: //*[@class='formActions']//button[contains(.,'Save') or contains(.,'Add')] not loaded within5 Secounds for click]]>
+    </line>
+    <line>
+      <![CDATA[Button 'UseSuggestedAddress' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'UseSuggestedAddress' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+    </line>
+    <line>
+      <![CDATA[╠═  1.  SubTestCase=> Address added conformation message should be display Status => TRUE]]>
+    </line>
+    <line>
+      <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[New Address has been submitted]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+    </line>
+    <line>
+      <![CDATA[╠═  1.  SubTestCase=> Address added conformation message should be display Status => TRUE]]>
+    </line>
+    <line>
+      <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[New Address has been submitted]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/visa.png]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458247]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_New_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458248]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_New_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered ' 30185848' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SurveypopupCloseIcon' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START>  30185848]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Step 1: The Browser launched]]>
+    </line>
+    <line>
+      <![CDATA[TestCase Name is => BrowserLaunch]]>
+    </line>
+    <line>
+      <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+    </line>
+    <line>
+      <![CDATA[Opening 'CHROME'  Browser...]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WB442637<br>ItemName=> Eagle Steel Base for Poly Bollard Post, 1731BASE<br> ItemPriceOnAddedCart=> 78.95<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WB442637' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Browser successfully launched]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase]]>
+    </line>
+    <line>
+      <![CDATA[Login to Site...]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Processing 'Log In']]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as NEWADD]]>
+    </line>
+    <line>
+      <![CDATA[Button '' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'TestAutoMSUSBUQASandesh@nqmo.com' into 'LoginUserName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Clicking at new Address Link]]>
+    </line>
+    <line>
+      <![CDATA[Enter password --> ***********]]>
+    </line>
+    <line>
+      <![CDATA[Login At Login Scenario...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AccountDetailsAddNewAddressLink' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entering Shipping Address values...]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Parag-TST-B-Auto-if26' into 'FirstName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Sany' into 'LastName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '446-546-4465' into 'PhoneNumber' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '234' into 'Extension' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Systemax' into 'CompanyName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Executed 'Log In' with Username => TestAutoMSUSBUQASandesh@nqmo.com/ Passwrod  => ***********]]>
+    </line>
+    <line>
+      <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+    </line>
+    <line>
+      <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'Zipcodefield' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '10004' into 'Zipcode' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'streetAddressLine1field' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartImage' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Street2' into 'AddressLine2' field ]]>
+    </line>
+    <line>
+      <![CDATA[Shopping cart is already Empty / single Item]]>
+    </line>
+    <line>
+      <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+    </line>
+    <line>
+      <![CDATA[Adding Item(s) into cart...]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'AddressDesc' field ]]>
+    </line>
+    <line>
+      <![CDATA[Check -> 'Set as default address' Checkbox]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SetAsDefaultAddress' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered ' 30185848' into 'SearchBarTextBox' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AddaddressButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[1.Searching and adding Item =======================START>  30185848]]>
+    </line>
+    <line>
+      <![CDATA[Page not loaded/Element By.xpath: //*[@class='formActions']//button[contains(.,'Save') or contains(.,'Add')] not loaded within5 Secounds for click]]>
+    </line>
+    <line>
+      <![CDATA[Button 'UseSuggestedAddress' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+    </line>
+    <line>
+      <![CDATA[╠═  1.  SubTestCase=> Address added conformation message should be display Status => TRUE]]>
+    </line>
+    <line>
+      <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+    </line>
+    <line>
+      <![CDATA[ ]]>
+    </line>
+    <line>
+      <![CDATA[----------------------------------------------------------------------]]>
+    </line>
+    <line>
+      <![CDATA[New Address has been submitted]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Payment Methods for CC]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'add To Cart' Button...]]>
+    </line>
+    <line>
+      <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[#----------------------------------#]]>
+    </line>
+    <line>
+      <![CDATA[ItemKey=> WB442637<br>ItemName=> Eagle Steel Base for Poly Bollard Post, 1731BASE<br> ItemPriceOnAddedCart=> 78.95<br>QtyOnAddedCart=>1.0]]>
+    </line>
+    <line>
+      <![CDATA[Item get added into Cart => 'WB442637' ]]>
+    </line>
+    <line>
+      <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+    </line>
+    <line>
+      <![CDATA[Final Not Found ItemList=> ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '123' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '' into 'MainCVC' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Verifying Address as NEWADD]]>
+    </line>
+    <line>
+      <![CDATA[Clicking at new Address Link]]>
+    </line>
+    <line>
+      <![CDATA[Post Verifications after 'Place Order' btn click]]>
+    </line>
+    <line>
+      <![CDATA[Waiting for OrderConfimationMessage...]]>
+    </line>
+    <line>
+      <![CDATA[Button 'AccountDetailsAddNewAddressLink' Clicked using javascript]]>
+    </line>
+    <line>
+      <![CDATA[Entering Shipping Address values...]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Parag-TST-B-Auto-19od' into 'FirstName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Sany' into 'LastName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '446-546-4465' into 'PhoneNumber' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered '234' into 'Extension' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Systemax' into 'CompanyName' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'Zipcodefield' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '10004' into 'Zipcode' field ]]>
+    </line>
+    <line>
+      <![CDATA[Button 'streetAddressLine1field' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field ]]>
+    </line>
+    <line>
+      <![CDATA[Entered 'Street2' into 'AddressLine2' field ]]>
+    </line>
+    <line>
+      <![CDATA[Order Confirmed Successfully with Order No=> 24458251]]>
+    </line>
+    <line>
+      <![CDATA[The OrderPlace_Business_CC_New_ShipAddTestCase passed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Entered '1 STATE ST, STE 2101' into 'AddressDesc' field ]]>
+    </line>
+    <line>
+      <![CDATA[Check -> 'Set as default address' Checkbox]]>
+    </line>
+    <line>
+      <![CDATA[Button 'SetAsDefaultAddress' Clicked]]>
+    </line>
+    <line>
+      <![CDATA[The Browsers(s) has been closed successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-06-11T13:34:53 IST" name="Customized Test Suite" finished-at="2025-06-11T13:36:53 IST" duration-ms="120301">
+    <groups>
+    </groups>
+    <test started-at="2025-06-11T13:34:53 IST" name="OrderPlacement" finished-at="2025-06-11T13:36:53 IST" duration-ms="120301">
+      <class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase">
+        <test-method signature="OrderPlace_Business_CC_New_ShipAdd()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase@622dd94c]" started-at="2025-06-11T13:34:53 IST" name="OrderPlace_Business_CC_New_ShipAdd" finished-at="2025-06-11T13:36:53 IST" duration-ms="119840" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]>
+            </line>
+            <line>
+              <![CDATA[Step 1: The Browser launched]]>
+            </line>
+            <line>
+              <![CDATA[TestCase Name is => BrowserLaunch]]>
+            </line>
+            <line>
+              <![CDATA[FlagEnvironment URL => https://qagecmsus.systemax.com]]>
+            </line>
+            <line>
+              <![CDATA[Opening 'CHROME'  Browser...]]>
+            </line>
+            <line>
+              <![CDATA[Browser successfully launched]]>
+            </line>
+            <line>
+              <![CDATA[The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase]]>
+            </line>
+            <line>
+              <![CDATA[Login to Site...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'LoginMyAccountCommonButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Button 'PopupLoginButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Processing 'Log In']]>
+            </line>
+            <line>
+              <![CDATA[Button '' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'TestAUTOUSBUQARohit@nqmo.com' into 'LoginUserName' field ]]>
+            </line>
+            <line>
+              <![CDATA[Enter password --> ***********]]>
+            </line>
+            <line>
+              <![CDATA[Login At Login Scenario...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'LoginSubmitButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Executed 'Log In' with Username => TestAUTOUSBUQARohit@nqmo.com/ Passwrod  => ***********]]>
+            </line>
+            <line>
+              <![CDATA[Deleteing 'Shopping Cart' Grid Content...]]>
+            </line>
+            <line>
+              <![CDATA[Verifying & deleting existing 'View Cart' items...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewCartImage' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Shopping cart is already Empty / single Item]]>
+            </line>
+            <line>
+              <![CDATA[Delete 'Shopping cart' handled Successfully...]]>
+            </line>
+            <line>
+              <![CDATA[Adding Item(s) into cart...]]>
+            </line>
+            <line>
+              <![CDATA[Entered ' 30185848' into 'SearchBarTextBox' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'SearchBarButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Button 'SurveypopupCloseIcon' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[1.Searching and adding Item =======================START>  30185848]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on 'add To Cart' Button...]]>
+            </line>
+            <line>
+              <![CDATA[Element 'ProductDetailsAddToCartButton' hovered...]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ProductDetailsAddToCartButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[#----------------------------------#]]>
+            </line>
+            <line>
+              <![CDATA[ItemKey=> WB442637<br>ItemName=> Eagle Steel Base for Poly Bollard Post, 1731BASE<br> ItemPriceOnAddedCart=> 78.95<br>QtyOnAddedCart=>1.0]]>
+            </line>
+            <line>
+              <![CDATA[Item get added into Cart => 'WB442637' ]]>
+            </line>
+            <line>
+              <![CDATA[<br> Around '1' items where added into 'Shopping Cart' Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Clicking on 'CheckOut' Btn at addtoCart Sidebar<br>]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewCartCheckOutButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Final Not Found ItemList=> ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'ViewShoppingCartCheckOutButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Verifying Address as NEWADD]]>
+            </line>
+            <line>
+              <![CDATA[Clicking at new Address Link]]>
+            </line>
+            <line>
+              <![CDATA[Button 'AccountDetailsAddNewAddressLink' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Entering Shipping Address values...]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'Parag-TST-B-Auto-if26' into 'FirstName' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'Sany' into 'LastName' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered '446-546-4465' into 'PhoneNumber' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered '234' into 'Extension' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'Systemax' into 'CompanyName' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'Zipcodefield' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Entered '10004' into 'Zipcode' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'streetAddressLine1field' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered 'Street2' into 'AddressLine2' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered '1 STATE ST, STE 2101' into 'AddressDesc' field ]]>
+            </line>
+            <line>
+              <![CDATA[Check -> 'Set as default address' Checkbox]]>
+            </line>
+            <line>
+              <![CDATA[Button 'SetAsDefaultAddress' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Button 'AddaddressButton' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[Page not loaded/Element By.xpath: //*[@class='formActions']//button[contains(.,'Save') or contains(.,'Add')] not loaded within5 Secounds for click]]>
+            </line>
+            <line>
+              <![CDATA[Button 'UseSuggestedAddress' Clicked using javascript]]>
+            </line>
+            <line>
+              <![CDATA[----------------------------------------------------------------------]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[=======***========'SubTestCase Status Start'===============***========]]>
+            </line>
+            <line>
+              <![CDATA[╠═  1.  SubTestCase=> Address added conformation message should be display Status => TRUE]]>
+            </line>
+            <line>
+              <![CDATA[=======***==========='SubTestCase Status End'================***=====]]>
+            </line>
+            <line>
+              <![CDATA[ ]]>
+            </line>
+            <line>
+              <![CDATA[----------------------------------------------------------------------]]>
+            </line>
+            <line>
+              <![CDATA[New Address has been submitted]]>
+            </line>
+            <line>
+              <![CDATA[Verifying Payment Methods for CC]]>
+            </line>
+            <line>
+              <![CDATA[strCardType => https://static.globalindustrial.com/site42/images/mastercard.png]]>
+            </line>
+            <line>
+              <![CDATA[Entered '123' into 'MainCVC' field ]]>
+            </line>
+            <line>
+              <![CDATA[Entered '' into 'MainCVC' field ]]>
+            </line>
+            <line>
+              <![CDATA[Button 'PlaceOrderButton' Clicked]]>
+            </line>
+            <line>
+              <![CDATA[Post Verifications after 'Place Order' btn click]]>
+            </line>
+            <line>
+              <![CDATA[Waiting for OrderConfimationMessage...]]>
+            </line>
+            <line>
+              <![CDATA[Order Confirmed Successfully with Order No=> 24458251]]>
+            </line>
+            <line>
+              <![CDATA[The OrderPlace_Business_CC_New_ShipAddTestCase passed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- OrderPlace_Business_CC_New_ShipAdd -->
+        <test-method is-config="true" signature="onTestFailure(org.testng.ITestResult)[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase@622dd94c]" started-at="2025-06-11T13:36:53 IST" name="onTestFailure" finished-at="2025-06-11T13:36:53 IST" duration-ms="460" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=OrderPlace_Business_CC_New_ShipAdd status=SUCCESS method=OrderPlace_Business_CC_New_ShipAddTestCase.OrderPlace_Business_CC_New_ShipAdd()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase@622dd94c] output=TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- onTestFailure -->
+        <test-method is-config="true" signature="tearDownOrderPlace_Business_CC_New_ShipAddTestCase()[pri:0, instance:com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase@622dd94c]" started-at="2025-06-11T13:36:53 IST" name="tearDownOrderPlace_Business_CC_New_ShipAddTestCase" finished-at="2025-06-11T13:36:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[The Browsers(s) has been closed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDownOrderPlace_Business_CC_New_ShipAddTestCase -->
+      </class> <!-- com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase -->
+    </test> <!-- OrderPlacement -->
+  </suite> <!-- Customized Test Suite -->
+</testng-results>

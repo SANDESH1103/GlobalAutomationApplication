@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" />
+    <script type="text/javascript" src="jquery-3.4.1.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Customized_Test_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Customized Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Customized_Test_Suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Customized_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Customized_Test_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Customized_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Customized_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Customized_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Customized_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">1 method,   1 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Customized_Test_Suite" class="hide-methods passed suite-Customized_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-Customized_Test_Suite -->
+                      <a href="#" panel-name="suite-Customized_Test_Suite" class="show-methods passed suite-Customized_Test_Suite"> (show)</a> <!-- show-methods passed suite-Customized_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Customized_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Customized_Test_Suite" title="com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase" class="method navigator-link" hash-for-method="OrderPlace_Business_CC_Existing_ShipAdd">OrderPlace_Business_CC_Existing_ShipAdd</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Customized_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Customized_Test_Suite" class="panel Customized_Test_Suite">
+          <div class="suite-Customized_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="OrderPlace_Business_CC_Existing_ShipAdd">
+                  </a> <!-- OrderPlace_Business_CC_Existing_ShipAdd -->
+                  <span class="method-name">OrderPlace_Business_CC_Existing_ShipAdd</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Customized_Test_Suite-class-passed -->
+        </div> <!-- panel Customized_Test_Suite -->
+        <div panel-name="test-xml-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Customized Test Suite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;OrderPlacement&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- OrderPlacement --&gt;
+&lt;/suite&gt; &lt;!-- Customized Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Customized Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">OrderPlacement (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Customized Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Customized Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Customized_Test_Suite');
+function tableData_Customized_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(1);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'OrderPlace_Business_CC_Existing_ShipAdd')
+data.setCell(0, 2, 'com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase')
+data.setCell(0, 3, 95038);
+window.suiteTableData['Customized_Test_Suite']= { tableData: data, tableDiv: 'times-div-Customized_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Customized_Test_Suite">
+              </div> <!-- times-div-Customized_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Customized Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">OrderPlace_Business_CC_Existing_ShipAdd</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">TestCase Name is => OrderPlace_Business_CC_Existing_ShipAddTestCase</span>
+                <span class="reporter-method-output">Step 1: The Browser launched 1</span>
+                <span class="reporter-method-output">TestCase Name is => BrowserLaunch</span>
+                <span class="reporter-method-output">FlagEnvironment URL => https://uatgecmsus.systemax.com</span>
+                <span class="reporter-method-output">Opening 'CHROME'  Browser...</span>
+                <span class="reporter-method-output">Browser successfully launched</span>
+                <span class="reporter-method-output">Login to Site...</span>
+                <span class="reporter-method-output">Button 'LoginMyAccountCommonButton' Clicked</span>
+                <span class="reporter-method-output">Button 'PopupLoginButton' Clicked using javascript</span>
+                <span class="reporter-method-output">Processing 'Log In'</span>
+                <span class="reporter-method-output">Button '' Clicked using javascript</span>
+                <span class="reporter-method-output">Entered 'TestAutoMSUSBUUATSandesh@yahoo.com' into 'LoginUserName' field </span>
+                <span class="reporter-method-output">Enter password --> ***********</span>
+                <span class="reporter-method-output">Login At Login Scenario...</span>
+                <span class="reporter-method-output">Button 'LoginSubmitButton' Clicked</span>
+                <span class="reporter-method-output">Executed 'Log In' with Username => TestAutoMSUSBUUATSandesh@yahoo.com/ Passwrod  => ***********</span>
+                <span class="reporter-method-output">Deleteing 'Shopping Cart' Grid Content...</span>
+                <span class="reporter-method-output">Verifying & deleting existing 'View Cart' items...</span>
+                <span class="reporter-method-output">Button 'ViewCartImage' Clicked</span>
+                <span class="reporter-method-output">Shopping cart is already Empty / single Item</span>
+                <span class="reporter-method-output">Delete 'Shopping cart' handled Successfully...</span>
+                <span class="reporter-method-output">Adding Item(s) into cart...</span>
+                <span class="reporter-method-output">Entered ' 30185848' into 'SearchBarTextBox' field </span>
+                <span class="reporter-method-output">Button 'SearchBarButton' Clicked using javascript</span>
+                <span class="reporter-method-output">1.Searching and adding Item =======================START>  30185848</span>
+                <span class="reporter-method-output">Clicking on 'add To Cart' Button...</span>
+                <span class="reporter-method-output">Element 'ProductDetailsAddToCartButton' hovered...</span>
+                <span class="reporter-method-output">Button 'ProductDetailsAddToCartButton' Clicked using javascript</span>
+                <span class="reporter-method-output">#----------------------------------#</span>
+                <span class="reporter-method-output">ItemKey=> WB442637<br>ItemName=> Eagle Steel Base for Poly Bollard Post, 1731BASE<br> ItemPriceOnAddedCart=> 79.95<br>QtyOnAddedCart=>1.0</span>
+                <span class="reporter-method-output">Item get added into Cart => 'WB442637' </span>
+                <span class="reporter-method-output"><br> Around '1' items where added into 'Shopping Cart' Successfully</span>
+                <span class="reporter-method-output">Clicking on 'CheckOut' Btn at addtoCart Sidebar<br></span>
+                <span class="reporter-method-output">Button 'ViewCartCheckOutButton' Clicked using javascript</span>
+                <span class="reporter-method-output">Final Not Found ItemList=> </span>
+                <span class="reporter-method-output">Button 'ViewShoppingCartCheckOutButton' Clicked using javascript</span>
+                <span class="reporter-method-output">Verifying Address as EXISTINGADD</span>
+                <span class="reporter-method-output">Verifying Payment Methods for CC</span>
+                <span class="reporter-method-output">strCardType => https://static.globalindustrial.com/site42/images/mastercard.png</span>
+                <span class="reporter-method-output">Entered '123' into 'MainCVC' field </span>
+                <span class="reporter-method-output">Entered '' into 'MainCVC' field </span>
+                <span class="reporter-method-output">Button 'PlaceOrderButton' Clicked</span>
+                <span class="reporter-method-output">Post Verifications after 'Place Order' btn click</span>
+                <span class="reporter-method-output">Waiting for OrderConfimationMessage...</span>
+                <span class="reporter-method-output">Order Confirmed Successfully with Order No=> 25042020</span>
+                <span class="reporter-method-output">The OrderPlace_Business_CC_Existing_ShipAddTestCase passed successfully</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Customized_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">OrderPlace_Business_CC_Existing_ShipAdd</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">onTestFailure([TestResult name=OrderPlace_Business_CC_Existing_ShipAdd status=SUCCESS method=OrderPlace_Business_C...)</span>
+                <span class="method-start">95039 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownOrderPlace_Business_CC_Existing_ShipAddTestCase</span>
+                <span class="method-start">95615 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+</html>

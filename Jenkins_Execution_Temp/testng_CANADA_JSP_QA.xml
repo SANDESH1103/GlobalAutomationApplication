@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Global Industrial">
+<!--  <listeners> --> 
+<!--  <listener class-name="com.systemax.selenium.utility.ExtentReporterNG"></listener> --> 
+<!--  </listeners> -->
+
+<!--  <listeners>  -->
+<!--         <listener parag sanyasi class-name="org.testng.reporters.EmailableReporter2" /> -->
+<!--  </listeners> -->
+
+<test name="OrderPlacement">
+	<classes>	
+<!-- 		<class name="com.systemax.selenium.testcases.DeletePreviousDateDataFromExcelTestCase"/>commented as found uncessarly display By Pg  -->	 
+
+<!--  		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_ChangeFreight_Existing_ShipAddTestCase"/> Blocked as system design on 10 Nov 23 By Pg-->
+ 
+		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddTestCase"/>
+		
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_FreightCollectTestCase"/> duplicate  -->
+		
+		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Business_OPENCREDIT_Existing_ShipAddTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Business_PAYPAL_Existing_ShipAddTestCase"/>	 USAOnlyTC  24 July 23 -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_Change_ShipAddTestCase"/>
+		
+		
+		
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Business_GICC_Existing_ShipAddTestCase"/> functionality removed by design 16 feb 2023-->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_AutoReorder_Existing_ShipAddTestCase"/>  USAOnlyTC  24 July 23 -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_Business_ChangeCC_Existing_ShipAddTestCase"/>
+		
+		
+<!-- 		<class name="com.systemax.selenium.testcases.PriceContractTestCase"/> commented as functionality Disabled at APP __Parag_21Sept23 -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_Existing_ShipAddTestCase"/>		
+		
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_AutoReorder_Existing_ShipAddTestCase"/>USAOnlyTC  24 July 23 -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_Change_ShipAddTestCase"/>
+<!-- <class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_ChangeFreight_Existing_ShipAddTestCase"/>  Blocked as system design on 10 Nov 23 By Pg -->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_Existing_ShipAddOrderHistroySearchTestCase"/> duplicate _sandesh 10may2024-->
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_New_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_ChangeCC_Existing_ShipAddTestCase"/>
+			
+		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_NewCC_Existing_ShipAddTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_PAYPAL_Existing_ShipAddTestCase"/>  USAOnlyTC  24 July 23 -->
+			<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_ChangeCC_AutoReorder_Existing_ShipAddTestCase"/> USA only Parag 24 Aug23  -->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_AutoReorderItemWithUPSItem_Existing_ShipAddTestCase"/> USA only Parag 24 Aug23 -->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_Consumer_CC_AutoReorderItemWithLTLItem_Existing_ShipAddTestCase"/>USA only Parag 24 Aug23 -->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_CU_NewCC_Unchk_FutureUse_DefaultMethod_AutoReorder_TestCase"/> USA only Parag 24 Aug23 -->
+
+			<class name="com.systemax.selenium.testcases.OrderPlace_CU_CC_Existing_ShipAddOrderHistroySearchTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_StockItem_Existing_ShipAdd_OrderDetails_CancelOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_NonStockItem_Existing_ShipAdd_OrderDetails_CancelOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderPlace_CU_CC_StockItem_Existing_ShipAdd_OrderDetails_CancelOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderPlace_CU_CC_NonStockItem_Existing_ShipAdd_OrderDetails_CancelOrderTestCase"/>
+			
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_VerifyAddaddressWithFreightCarrier_UPSItemTestCase"/> Add address Freight carrier option not present -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_AddAddress_KeepThisAddressSelect_TestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_VerifyOrderSummery_ByReduceBulkQtyTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_JrBuyer_LessThanLimit_OrderHistroySearchTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_Associate_LessThanLimit_OrderHistroySearchTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Approve_Above_Limit_Verify_ApproveOrderTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Associate_Approve_Above_Limit_Verify_ApproveOrderTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Approve_Above_Limit_Verify_OrderHistoryTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Associate_Approve_Above_Limit_Verify_OrderHistoryTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Associate_Deny_Above_Limit_Verify_DeniedOrderTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Deny_Above_Limit_Verify_DeniedOrderTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Above_Limit_Verify_AwaitingApprovalTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_Associate_Above_Limit_Verify_AwaitingApprovalTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Approve_Above_Limit_Verify_AdminApproveOrderPgTestCase"/>
+   		<class name="com.systemax.selenium.testcases.OrderPlace_JrBuyer_Deny_Above_Limit_Verify_AdminDeniedOrderPgTestCase"/>
+<!--    	 	<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_AutoReorder_Verify_PDP_SubscriptionMsg_TestCase"/> Auto reorder not available for CA env sandesh 18apr 2024-->
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_RemoveContractualItem_VerifyOrderSummeryTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_NewCC_Unchk_ForFutureUse_VerifyPaymentOptionsPgTestCase"/> 
+		<!--  	<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_RemoveFreeShippingAutoReorderItem_VerifyOrderSummeryTestCase"/>   Auto reorder not available_sandesh6may2024 -->
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_TaxExemptedAddress_VerifyOrderSummeryTestCase"/> 
+		<class name="com.systemax.selenium.testcases.OrderPlace_VerifyStateRestrictedMsgTestCase"/> 
+		
+		<class name="com.systemax.selenium.testcases.OrderPlace_BU_OPENCREDIT_MasterLockItem_ExistingKey_TestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.OrderPlace_BU_OPENCREDIT_MasterLockItem_NewKey_TestCase"/> 
+	</classes>
+</test>
+
+
+<test name="CheckOut">
+	<classes>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_NewCC_Existing_ShipAddTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.Checkout_Business_NewCC_Existing_ShipAddTestCase"/>	
+		<class name="com.systemax.selenium.testcases.Checkout_Business_NewCC_Existing_ShipAddTestCase"/>	
+		<class name="com.systemax.selenium.testcases.Checkout_ShoppingCart_AddToListAndVerifyAtAccountMgmtTestCase"/>		
+		<class name="com.systemax.selenium.testcases.Checkout_Business_NewCC_Existing_ShippAdd_OrderHistory_CancelOrderTestCase"/>
+
+		<class name="com.systemax.selenium.testcases.Checkout_Business_EmailForgotPasswordTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_EmailPasswordFreeLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_SmsForgotPasswordTestCase"/> 
+		<class name="com.systemax.selenium.testcases.Checkout_Business_SmsPasswordFreeLoginTestCase"/> 
+	
+		<class name="com.systemax.selenium.testcases.Checkout_Business_UserIdPasswordFreeLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_CC_DeleteExistingAndAddNew_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_CC_NoDefault_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_ChangeCC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_EditCC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_EmailForgotPasswordUserNameLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_NewCC_New_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_NonCancellable_CancellableItems_OrderHistory_CancelTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_RepeatGuest_ForgetPassword_ValidationMsgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_RepeatGuest_Login_ValidationMsgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_RepeatGuest_PasswordFreeLogin_ValidationMsgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Business_WithoutCredentials_ForgotPassword_EmailForgotPasswordTestCase"/>
+ 			
+ 		<class name="com.systemax.selenium.testcases.Checkout_Business_EmailForgotPasswordOrderPlaceTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_Consumer_EmailForgotPasswordOrderPlaceTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.Checkout_Business_CC_Existing_ShipAdd_MultiLineOrderOrderHistoryCancelTestCase"/> -->
+	 	<class name="com.systemax.selenium.testcases.Checkout_Business_GuestCheckoutValidationMsgTestCase"/>
+        <class name="com.systemax.selenium.testcases.Checkout_Consumer_GuestCheckoutValidationMsgTestCase"/>
+       <class name="com.systemax.selenium.testcases.Checkout_QuoteCreation_CartSubTotalMaxThan5K_OrderPlace_BU_CC_ShipAddTestCase"/> 
+<!--      get Quote link enable now if sub total greater than 5000 2jan2024 sandesh--> 
+		<class name="com.systemax.selenium.testcases.Checkout_QuoteCreation_Business_CC_Existing_ShipAddTestCase"/>
+
+
+
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_TermsAndConditionsLinkTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_CartIDSectionTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_PromoCodeSectionTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_ExtendedServicePlanSectionTestCase"/>  Extended service warranty not available for ca _sandesh 14mar2024-->
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveClearanceItem_VerifyOrderSummeryTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemovePromotionalItem_VerifyOrderSummeryTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveBulkQtyItem_VerifyOrderSummeryTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveFreeShippingItem_VerifyOrderSummeryTestCase"/>  free shipping option not present-->
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_LTLWithUPSItem_VerifyShippingMethodTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveLTLItem_VerifyShippingMethodTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveUPSItem_VerifyShippingMethodTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_ConvertUPSItemToLTL_VerifyShippingmethodAdditionalChrgsTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_UserNameForgotPasswordTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_WithoutCredentials_ForgotPwd_UserNameForgotPwd_TestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_EditDefaultAddress_VerifyAtShippingAddressPgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_DeleteDefaultAddress_VerifyAtShippingAddressPgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_EditDefaultCC_VerifyAtPaymentOptionsPgTestCase"/>
+		<class name="com.systemax.selenium.testcases.Checkout_BU_DeleteDefaultCC_VerifyAtPaymentOptionsPgTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_Existing_ShipAdd_CancelOrder_OrderCancellaionNoticeMail_TestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_Existing_ShipAdd_OrderDetails_CancelItemTestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_Existing_ShipAdd_VerifyOrderCnfmMail_TestCase"/>
+ 		<class name="com.systemax.selenium.testcases.Checkout_BU_ExpiredCardValidationMsgTestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.Checkout_ResetPasswordPg_LastThreePass_ValidationMsg_TestCase"/>
+ 		<class name="com.systemax.selenium.testcases.Checkout_RepeatGuest_BU_Login_ValidationMsgTestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.Checkout_BU_PromocodeType2Functionality_TestCase"/>
+ 		
+	</classes>
+</test>
+<test name="GuestUser">
+	<classes>
+<!--   		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Business_CC_ChangeFreightTestCase"/> Blocked as system design on 10 Nov 23 By Pg -->
+ 
+		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Business_CCTestCase"/>
+		<!-- 		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Business_GICCTestCase"/>  functionality removed by design 16 feb 2023-->
+<!-- 	<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Business_PAYPALTestCase"/> USA only  -->
+		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Consumer_CCTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Consumer_PAYPALTestCase"/>  USA only -->
+<!-- 		<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Consumer_CC_ChangeFreightTestCase"/>  Blocked as system design on 10 Nov 23 By Pg  -->
+		<class name="com.systemax.selenium.testcases.RepeatGuestUser_Business_OrderPlace_ValidationMSG_CCTestCase"/>
+		<class name="com.systemax.selenium.testcases.RepeatGuestUser_Consumer_OrderPlace_ValidationMSG_CCTestCase"/>
+		<class name="com.systemax.selenium.testcases.RepeatGuest_Business_Login_ValidationMsgTestCase"/>
+        <class name="com.systemax.selenium.testcases.RepeatGuest_Business_PasswordFreeLogin_ValidationMsgTestCase"/>
+        <class name="com.systemax.selenium.testcases.RepeatGuest_Business_ForgetPassword_ValidationMsgTestCase"/>
+        
+        	<class name="com.systemax.selenium.testcases.RepeatGuest_BU_RegistrationPg_ValidationMsgTestCase"/> 
+	</classes>
+</test> 
+
+
+<test name="Product_Details_Page_PDP">
+	<classes>
+		<class name="com.systemax.selenium.testcases.ProductDetailsApplyZipCodesTestCase"/>
+		<class name="com.systemax.selenium.testcases.ProductDetailsChangeQuantityAddToCartTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.ProductDetailsShareOptionsTestCase"/>		
+		<class name="com.systemax.selenium.testcases.ProductDetailsSubmitCustomerReviewTestCase"/>
+		
+			 
+	  	<class name="com.systemax.selenium.testcases.ProductDetailsPageCallForPricingTextTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.ProductDetailsOutOfStockFunctionalityTestCase"/>
+        <class name="com.systemax.selenium.testcases.ProductDetailsCompareFunctionalityTestCase"/>
+          <class name="com.systemax.selenium.testcases.ProductDetailsCustomizeItemFunctionalityTestCase"/>
+         <class name="com.systemax.selenium.testcases.ProductDetailsGroupViewAllLinkFunctionalityTestCase"/> 
+         
+         <class name="com.systemax.selenium.testcases.AddToListAndVerifyAtAccountMgmtTestCase"/>
+<!--view all links not present on pdp 11 sep 2023-->
+
+			<class name="com.systemax.selenium.testcases.ProductDetailsSeePriceInCartTextTestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetails1clickReorderTestCase"/>  
+			<class name="com.systemax.selenium.testcases.ProductDetailsStickyHeaderTestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetailsRecommendedWidgetsTestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetailsMasterLockLockerLockFunctionalityTestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetailsCustomCutItemFunctionalityTestCase"/> 
+			<class name="com.systemax.selenium.testcases.ProductDetailsMultipleVariantFuctionalityTestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetailsItemsImage_PriceChanges_on_Color_SelctionTestCase"/>
+			<class name="com.systemax.selenium.testcases.NonLoginUser_AddToListAndVerifyAtAccountMgmtTestCase"/>
+			
+			<class name="com.systemax.selenium.testcases.CategoryNavigation_PLPAndPDP_Breadscrum_TestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetails_ImageCarousel_UpdateQTY_PlaceOrder_TestCase"/>
+			<class name="com.systemax.selenium.testcases.ProductDetailsPage_Identify_MultipleSections_TestCase"/>
+	</classes>
+</test>
+
+
+<test name="Product Listing Page_PLP">
+	<classes>
+		<class name="com.systemax.selenium.testcases.PLPCompareTwoThreeFourProductsTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.PLPVerifyFiltersTestCase"/>	already have similar kind of test case	_Sanesh 20June2024	 -->
+<!-- 		<class name="com.systemax.selenium.testcases.PLPCategoriesNavigationPaginationTestCase"/>  blocking as Canada Execution leads to infinite  -->
+<!-- 		<class name="com.systemax.selenium.testcases.PLPVerifyLeftToRightNavigationTestCase"/> blocking as functionality has been removed -->
+		
+		
+		<class name="com.systemax.selenium.testcases.PLPVerifySortByFunctionalityTestCase"/>   
+		
+		<class name="com.systemax.selenium.testcases.PlpCompareProductsPageTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.PLPLeftNavigationMultipleFiltersTestCase"/> infinite loop 2jan_2024 Sandesh-->
+		<class name="com.systemax.selenium.testcases.PLPLeftNavigationSingleFilterTestCase"/>
+		
+		
+	<class name="com.systemax.selenium.testcases.PLPListViewAddToCartFunctionalityTestCase"/> 
+		<!-- 		view all link not present on pdp 20sep2023 -->
+	<class name="com.systemax.selenium.testcases.PLPAssembledUnassembledListViewFunctionalityTestCase"/> 
+	<!-- view all link not present on pdp 20sep2023-->
+		<class name="com.systemax.selenium.testcases.SearchProductPlpCompareTestCase"/>
+		
+			<class name="com.systemax.selenium.testcases.PLPSearchByCategoryApplySortByFilterSelectRandomProductTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPToPDPRedirectionByProductImageAndNameTestcase"/>
+			<class name="com.systemax.selenium.testcases.PLPListViewAddToListFunctionalityTestCase"/>
+			<class name="com.systemax.selenium.testcases.NonLoginUser_PLPListViewAddToListFunctionalityTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPAddOnOrRelatedProductListViewAddToCartTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPAddOnOrRelatedProductListViewToPDPRedirectionTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPListViewTopNavigationFiltersTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPApplyAndRemoveFilterNavigateToPreviousPageTestCase"/>
+			<class name="com.systemax.selenium.testcases.PLPListViewAddToList_ForgotPassword_NonLoggedInUserTestCase"/>
+			<class name="com.systemax.selenium.testcases.NonLoginUser_PLPListViewAddToList_CreateAccount_TestCase"/> 
+
+			<!-- 	<class name="com.systemax.selenium.testcases.PLPListView_Product_MultipleAttributeDropdown_TestCase"/>  Functionality not available sandesh_17oct2024 -->
+	</classes>
+</test>
+<!-- PicGroupGridCompareTwoThreeFourProductsTestCase -->
+
+<test name="Quote Creation">
+	<classes>		
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_CC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.QuoteToOrder_Business_CC_Existing_ShipAddTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Order_Business_OpenCredit_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_AdditionalCharges_CC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_CC_Change_ShipAddTestCase"/>  
+<!--  <class name="com.systemax.selenium.testcases.QuoteCreation_Business_CC_ChangeFreight_Existing_ShipAddTestCase"/> Blocked as system design on 10 Nov 23 By Pg  -->
+
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_CC_Edit_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_CC_New_ShipAddTestCase"/>
+<!--   USAOnlyTC  24 July 23  add adddes workign so umcommented -->
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Order_Business_CC_Existing_ShipAddTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Order_BU_OPENCREDIT_AdditionalCharges_ShipAddTestCase"/>
+		 <class name="com.systemax.selenium.testcases.QuoteToOrder_Business_NewCC_Existing_ShipAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.QuoteCreation_Business_ShoppingCart_ApplyPromoCode_CC_Existing_ShipAddTestCase"/>
+   <!-- <class name="com.systemax.selenium.testcases.QuoteCreation_Business_Autoreorder_CC_Existing_ShipAddTestCase"/> Auto reorder functionality not available 23 aug 2023-->
+  		<class name="com.systemax.selenium.testcases.QuoteCreation_CartSubTotalMaxThan5K_OrderPlace_BU_CC_ShipAddTestCase"/> 
+
+		<class name="com.systemax.selenium.testcases.QuoteCreation_SendQuoteToMultipleEmails_AccessEmailLink_OrderPlaceTestCase"/>
+<!-- <class name="com.systemax.selenium.testcases.QuoteCreation_BU_PCS_PartialQuoteConversion_OrderPlace_CC_ShipAddTestCase"/>	Pcs out of stock item changes not reflect on web need to be refresh couchbase catche mannually by dheeraj sir comment by sandesh 9jan2024 -->
+		
+	</classes>
+</test>
+
+<test name="Quick Order">
+	<classes>		
+	<!-- <class name="com.systemax.selenium.testcases.OrderPlace_QuickOrderByUploadDocTestCase"/>functionality removed by design 16 feb 2023  -->
+	<!-- <class name="com.systemax.selenium.testcases.OrderPlace_QuickOrder_Business_CC_Existing_ShipAddTestCase"/>functionality removed by design 16 feb 2023 / removed on 16 june 23  		   -->
+	</classes>
+</test>
+
+<test name="Shopping_Cart/View_Cart">
+	<classes>	
+		<class name="com.systemax.selenium.testcases.AddToCartTestCase"/> 
+		<class name="com.systemax.selenium.testcases.ViewCartSaveForlaterFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.ViewCartDeteleAllItemsFunctionalityTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.ViewCartCalculateShippingMethodsTestCase"/> Disabled this TC  as ground option not avaibale _10 OCT 23  -->
+		<class name="com.systemax.selenium.testcases.ViewCartCalculateShippingPromoCodeTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.AddToCartUpdateQuantityAtViewCartTestCase"/>
+		<class name="com.systemax.selenium.testcases.AddToListTestCase"/>	
+
+        <class name="com.systemax.selenium.testcases.ShoppingCartAddToListAndVerifyAtAccountMgmtTestCase"/>
+        
+        <class name="com.systemax.selenium.testcases.ViewCartShareOptionsTestCase"/>
+        
+        <class name="com.systemax.selenium.testcases.ViewCart_ProductRelated_Saveforlater_RecentlyViewedTestCase"/>
+<!--         <class name="com.systemax.selenium.testcases.ViewCartPrintFunctionality_NonLoggedInUserTestCase"/> selenium stuck issue_Sandesh_21June2024-->
+		<class name="com.systemax.selenium.testcases.ViewCart_CartIDSection_UserLoggedInTestCase"/>
+		<class name="com.systemax.selenium.testcases.ViewCart_CartIDSection_NonLoggedInUserTestCase"/>
+		
+			<class name="com.systemax.selenium.testcases.ViewCart_EmptyCartNewProductsAndShopNowRedirection_NonLoggedInUser_TestCase"/>
+			<class name="com.systemax.selenium.testcases.ViewCart_ShareCartEmailVerification_PlaceOrder_TestCase"/> 
+<!-- 	<class name="com.systemax.selenium.testcases.ViewCart_ConsumableItemSection_TestCase"/> this section not available in canada -->
+<!--         <class name="com.systemax.selenium.testcases.ViewCartWarrantyPlanCalculateWarrantyTestCase"/> USAOnlyTC  24 July 23 -->
+
+   <!--    <class name="com.systemax.selenium.testcases.ShoppingCart_Business_OrderSummery_AppliedDiscountsTestCase"/> Discount lables(Clearance,Promotional) not displayed properly 21 aug 2023-->
+   <!--         <class name="com.systemax.selenium.testcases.ViewCartDiffZipCodesDiffShippingMethodsCalEstShippingTestCase"/>  No Shipping Methods blocked  25 aug 23 -->
+	</classes>
+</test>
+
+<test name="Login">
+	<classes> 
+		<class name="com.systemax.selenium.testcases.VerifyMultipleLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.VerifyForgetYourPasswordLinkByEmailTestCase"/>
+		<class name="com.systemax.selenium.testcases.VerifyForgotyourpasswordRequestSubmitTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.EmailPasswordFreeLoginTestCase"/>
+ 		<class name="com.systemax.selenium.testcases.SmsPasswordFreeLoginTestCase"/> 
+		
+ 		<class name="com.systemax.selenium.testcases.VerifyForgotYourPasswordOtpBySmsTestCase"/> 
+		 <class name="com.systemax.selenium.testcases.Business_WithoutCredentials_ForgotPassword_EmailForgotPasswordTestCase"/>
+        <class name="com.systemax.selenium.testcases.Business_WithoutCredentials_ForgotPassword_SMSForgotPasswordTestCase"/> 
+        <class name="com.systemax.selenium.testcases.UserIdPasswordFreeLoginTestCase"/>
+        <class name="com.systemax.selenium.testcases.Consumer_EmailPasswordFreeLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.Consumer_UserId_PasswordFreeLoginTestCase"/>
+		<class name="com.systemax.selenium.testcases.Consumer_VerifyForgetYourPasswordLinkByEmailTestCase"/>
+		<class name="com.systemax.selenium.testcases.Consumer_VerifyForgotYourPasswordOtpBySmsTestCase"/> 
+		
+		<class name="com.systemax.selenium.testcases.VerifyForgetPasswordLinkByUserNameTestCase"/>
+		<class name="com.systemax.selenium.testcases.BU_WithoutCredentials_ForgotPwd_UserNameForgotPwdTestCase"/>
+		<class name="com.systemax.selenium.testcases.VerifyResetPasswordPg_LastThreePass_ValidationMsg_TestCase"/>
+		
+			<class name="com.systemax.selenium.testcases.BU_WithoutCredentials_WishList_UserNameForgotPwdTestCase"/> 
+ 		<class name="com.systemax.selenium.testcases.BU_WishList_UserNameForgotPasswordTestCase"/> 
+ 		
+ 		<class name="com.systemax.selenium.testcases.VerifyMultipleForgotPasswordLinkTestCase"/>
+ 		
+ 		<class name="com.systemax.selenium.testcases.BU_ForgotPassword_PwdRequirements_TestCase"/>
+	</classes>
+</test> 
+
+<test name="Order Histroy">
+	<classes> 
+ 		<class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_Existing_ShipAddOrderHistroySearchTestCase"/>
+ 		
+ 		<class name="com.systemax.selenium.testcases.OrderHistorySearchByValueTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderHistoryFilterbyOrderStatusTestCase"/>
+		
+<!-- 		<class name="com.systemax.selenium.testcases.OrderHistorySearchByOrderDeliveryDateTestCase"/> inadequeate data  -->
+<!-- 		<class name="com.systemax.selenium.testcases.OrderHistoryFilterByMultipleOptionsTestCase"/>    blocked by Parag No estimated deviey seciton    -->
+		
+		
+<!-- 		<class name="com.systemax.selenium.testcases.OrderHistorySearchByOrderCreationDateTestCase"/> inadequeate data  -->
+		<class name="com.systemax.selenium.testcases.OrderHistorySortByTestCase"/>
+		<class name="com.systemax.selenium.testcases.OrderHistoryPrintTestCase"/>
+		<!-- blocked as not working on canada -->  
+<!-- 		<class name="com.systemax.selenium.testcases.OrderHistoryCancelRandomelySelectedOrderTestCase"/> blocked by Parag as no cancel order 28july 23 -->
+
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_SelectRandomOrderOrderDetailsPgCancelOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_CU_CancelRandomelySelectedOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_CU_SelectRandomOrderOrderDetailsPgCancelOrderTestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_CU_PrintTestCase"/> 
+			<!-- selenium stuck issue_Sandesh_21June2024-->
+			
+				<class name="com.systemax.selenium.testcases.OrderHistory_BU_ReturnItemLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_TrackOrderLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_ShippmentLevel_TrackOrderLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_InvoiceLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_ViewOrderLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.CancelOrderFromWebVerifySRCNumAtPCS_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_TrackingIdLink_Redirection_TestCase"/>
+			<class name="com.systemax.selenium.testcases.OrderHistory_BU_WriteAReviewLink_Redirection_TestCase"/>
+				
+
+	</classes>
+</test> 
+<test name="Account Management">
+	<classes>		
+		 
+		
+		<class name="com.systemax.selenium.testcases.AccountMgmtChangePasswordTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.AccountMgmtAddressAddTestCase"/>
+	 	<class name="com.systemax.selenium.testcases.AccountMgmtAddressSingleDeleteTestCase"/>  
+<!-- 	 USAOnlyTC  24 July 23 -->
+		<class name="com.systemax.selenium.testcases.AccountMgmtAddressSingleEditTestCase"/>	
+		 
+		<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardAddTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardSingleDeleteTestCase"/>  
+<!-- uncomment  as Adding New Card issue resolved now Sandesh_02jan2024-->
+		<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardSingleEditTestCase"/>
+		
+		<!-- 		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListCombinedListTestCase"/> Old functionality implemented now same item can save into multiple List 22_05_2025_Sandesh-->
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListSingleEditTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.AccountMgmtOrderHistoryReorderTestCase"/>		
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListSingleDeleteTestCase"/>
+		<class name="com.systemax.selenium.testcases.Bug_AccountMgmtMegaMenuShopallcategoreyViewTestCase"/>
+		<class name="com.systemax.selenium.testcases.Bug_ShoopingListsSelectProductFromListPdpTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListAddAllItemsTocartFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListChangeQtyAddAllItemsTocartFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListAddFewItemsTocartFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListAddSingleItemTocartFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListRemoveitemsFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListRemoveitemsFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListCreateSharedListTestCase"/>
+		<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardAddAndVerifyAtCheckoutPageTestCase"/>
+		
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_AddressAddAndVerifyAtCheckoutPageTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ShoppingListRandomSelectItemFromListRedirectedToPDPTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressAddAndVerifyAtCheckoutPageTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressAddTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CCAddAndVerifyAtCheckoutPageTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressSingleEditTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressSingleEdit_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmtAddressSingleEdit_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressSingleDeleteTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressSingleDelete_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmtAddressSingleDelete_VerifyAtCheckoutTestCase"/>
+			
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardAddTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardSingleEditTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardSingleEdit_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardSingleDelete_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardSingleDelete_VerifyAtCheckoutTestCase"/>			
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardSingleDeleteTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_OrderDetailsReorder_OPENCREDIT_TestCase"/>
+<!-- 			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_OrderDetailsReorder_PAYPAL_TestCase"/> Paypal not available for CA sandesh 16 nov 2023-->
+<!-- 			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_OrderDetailsReorder_PAYPAL_TestCase"/> Paypal not available for CA sandesh 16 nov 2023-->
+
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_OrderHeaderReorder_CC_TestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_OrderHeaderReorder_CC_TestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_OrderHeaderReorder_OPENCREDIT_TestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_OrderHistoryReorderTestCase"/>
+<!-- 			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_OrderHeaderReorder_PAYPAL_TestCase"/> Paypal not available for CA sandesh 20 nov 2023-->
+<!-- 			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_OrderHeaderReorder_PAYPAL_TestCase"/> Paypal not available for CA sandesh 20 nov 2023-->
+
+
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ShoppingList_CreatePrivateListTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_ShoppingList_CreatePrivateListTestCase"/>
+			
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_CreditCardAdd_VerifyInvalidExpiryYearValidationTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_CU_CreditCardAdd_VerifyInvalidExpiryYearValidationTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_CreditCardSingleEdit_VerifyAtCheckoutTestCase"/>
+			
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_EditDefaultAddress_VerifyAtCheckoutPageTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_DeleteDefaultCC_VerifyAtCheckoutTestCase"/>
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_EditDefaultCC_VerifyAtCheckoutTestCase"/>
+			
+			<class name="com.systemax.selenium.testcases.AccountMgmt_BU_AccountDetails_ShouldNotBeLastThreePasswordValidationMsg_TestCase"/>
+ 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_BrowseHistory_VerifyPDPRedirection_TestCase"/>
+ 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_BrowseHistory_RemoveSingleItem_TestCase"/>
+ 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_BrowseHistory_RemoveAllItem_TestCase"/>
+ 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ChangePassword_LoginAtCheckoutTestCase"/> 
+  	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ChangePassword_WishListLoginTestCase"/>
+  	
+  	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ShoppingList_AddSeePriceInCartItemToCart_UserLoggedIn_TestCase"/>
+ 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_ShoppingList_AddCallForPricingItemToCart_UserLoggedIn_TestCase"/>
+	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_Overview_ViewOrderHistoryLink_TestCase"/>
+    <class name="com.systemax.selenium.testcases.AccountMgmt_BU_Overview_ViewOrderAndOrderNumberLink_TestCase"/>
+    <class name="com.systemax.selenium.testcases.AccountMgmt_BU_Overview_QuotesViewAllLink_TestCase"/>
+			
+	<!--    <class name="com.systemax.selenium.testcases.AccountMgmt_BU_ReportsPrintFunctionality_TestCase"/> selenium stuck issue_Sandesh_21June2024-->
+   <class name="com.systemax.selenium.testcases.AccountMgmt_BU_ReportsDownloadFunctionality_TestCase"/>
+    <class name="com.systemax.selenium.testcases.AccountMgmt_BU_InvoicesDownloadFunctionality_TestCase"/>
+    <class name="com.systemax.selenium.testcases.AccountMgmt_BU_Overview_SendRequestToSalesRepersentativeMsg_TestCase"/>
+   <class name="com.systemax.selenium.testcases.AccountMgmt_BU_AccountDetails_ChangePrimaryEmailId_TestCase"/>
+   
+   	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_BulkInvoicesDownloadFunctionality_TestCase"/>
+	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_BulkInvoicesPrint_TestCase"/>
+	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_InvoicePrint_TestCase"/>
+		</classes>
+</test>
+
+<test name="Recommandate Widgets">
+	<classes> 
+		<class name="com.systemax.selenium.testcases.RecomWidgetsPlaceOrderTestCase"/>
+		<class name="com.systemax.selenium.testcases.RecomWidgetsCategoryNavigationTestCase"/>
+	</classes>
+</test> 
+
+<test name="Registration">
+	<classes> 
+<!-- 	 	<class name="com.systemax.selenium.testcases.CreateAccountWithValidInputs_BusinessTestCase"/> -->
+<!-- 		<class name="com.systemax.selenium.testcases.CreateMultipleAccounts_WithValidInputsTestCase"/>  -->
+
+<class name="com.systemax.selenium.testcases.CreateAccountPageValidationsTestCase"/>
+
+	</classes>
+</test>
+
+
+
+<test name="Homepage">
+	<classes>		
+		<class name="com.systemax.selenium.testcases.HomePageVerifyLeftToRightNavigationTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.HomePage_ClearanceWidget_VerifyLeftToRightNavigationTestCase"/> Clearance widget not available sandesh_17oct2024-->
+		<class name="com.systemax.selenium.testcases.HomePage_BU_VerifyLeftToRightNavigation_UserLoggedInTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_AddToCart_NonLoggedInUserTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_AddToCart_UserLoggedInTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_AddToList_UserLoggedInTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_AddToList_NonLoggedInUserTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_RedirectTo_PDP_NonLoggedInUserTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_RecommendedCarasoule_RedirectTo_PDP_UserLoggedInTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_VerifyNewUserSectionFunctionalityTestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_Categories_To_SelectedCategoryPageByNonLoggedInUserTestCase"/>
+		
+		
+		<class name="com.systemax.selenium.testcases.ClearancePage_SelectedCategoryPLPPagination_TestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.HomePage_BU_NewUserSection_LoginPage_SMS_PwdFreeLogin_TestCase"/>
+		<class name="com.systemax.selenium.testcases.HomePage_BU_NewUserSection_LoginPage_UserID_PwdFreeLogin_TestCase"/>
+	</classes>
+</test>
+
+<!-- <test name="NewsLetter"> Newsletter section removed from UAT sandesh_19june2024-->
+<!-- 	<classes>	 -->
+<!-- 		<class name="com.systemax.selenium.testcases.LoginUser_StickyNewsletterApperanceTestCase"/>       --> 
+<!--  		<class name="com.systemax.selenium.testcases.NonLoginUser_StickyNewsletterApperanceTestCase"/>		 --> 
+
+<!-- 			<class name="com.systemax.selenium.testcases.LoginUser_StaticNewsletterTestCase"/> -->
+<!-- 			<class name="com.systemax.selenium.testcases.NonLoginUser_StaticNewsletterTestCase"/> -->
+			
+<!-- 			<class name="com.systemax.selenium.testcases.HomePage_CU_StaticNewsletter_UserLoggedInTestCase"/> -->
+<!-- 			<class name="com.systemax.selenium.testcases.HomePage_BU_StaticNewsletterWithoutEmailId_Subscribe_UserLoggedInTestCase"/> -->
+<!-- 			<class name="com.systemax.selenium.testcases.HomePage_StaticNewsletter_WithoutEmailId_Subscribe_NonLoggedInUserTestCase"/> -->
+<!-- 			<class name="com.systemax.selenium.testcases.HomePage_CU_StaticNewsletterWithoutEmailId_Subscribe_UserLoggedInTestCase"/> -->
+<!-- 	</classes> -->
+<!-- </test>  -->
+
+<!--  <test name="NewArrivals"> page is replace with 'New product page' _sandesh 27may2024 -->
+<!-- 	<classes>	  -->
+<!-- 		<class name="com.systemax.selenium.testcases.NewArrivalsCategoryNavigationTestCase"/> New arrivals page replace with New products page _sandesh 28mar2024 -->
+		
+<!-- 		<class name="com.systemax.selenium.testcases.NewArrivals_BU_CategoryNavigation_UserLoggedInTestCase"/> New arrivals page replace with New products page _sandesh 28mar2024-->
+<!--  			<class name="com.systemax.selenium.testcases.NewArrivals_CategorySectionRedirectionToPLPVerification_UserLoggedInTestCase"/> -->
+<!-- 			<class name="com.systemax.selenium.testcases.NewArrivals_CategorySectionRedirectionToPLPVerification_NonLoggedInUserTestCase"/>   -->
+<!-- 			<class name="com.systemax.selenium.testcases.NewArrivals_TrendingNowSection_AddToCart_UserLoggedInTestCase"/> New arrivals page replace with New products page _sandesh 28mar2024-->
+<!-- 			<class name="com.systemax.selenium.testcases.NewArrivals_TrendingNowSection_RedirectToPDP_UserLoggedInTestCase"/> New arrivals page replace with New products page _sandesh 28mar2024-->
+<!-- 			<class name="com.systemax.selenium.testcases.NewArrivals_TrendingNowSection_RedirectTo_PDP_NonLoggedInUserTestCase"/>	New arrivals page replace with New products page _sandesh 28mar2024 -->
+<!-- 	</classes>  -->
+<!--  </test> -->
+
+<test name="Search">
+	<classes>
+		<class name="com.systemax.selenium.testcases.SearchResultByStringTestCase"/> 
+		
+		<class name="com.systemax.selenium.testcases.SearchResultByAttributeTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByItemKeyAddToCartTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByLegacyNumberTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByMPNTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByItemKeyTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByPartNumberTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByIncompleteProductDescriptionTestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchResultByInvalidAlphaNumricAndSpecialCharecterTestCase"/>
+		
+		
+		<class name="com.systemax.selenium.testcases.Search_RelatedProductsAndAddOns_AddToCart_TestCase"/>
+		<class name="com.systemax.selenium.testcases.Search_RecommandedProduct_AddToCart_TestCase"/>
+	
+	
+		<class name="com.systemax.selenium.testcases.SearchProduct_PlpCompare_AddToList_TestCase"/>
+		<class name="com.systemax.selenium.testcases.SearchProduct_PlpCompare_EmailComparison_TestCase"/>
+	
+	</classes>
+</test> 
+
+ 
+<!-- ========================================================================== -->
+
+<!-- <test name="DataBase Cleanup ">  -->
+<!-- 	<classes> -->
+<!-- 		<class name="com.systemax.selenium.testcases.DataResetInSQLDatabaseTestCase"/>		  -->
+<!-- 	</classes> -->
+<!-- </test>  -->
+<test name="Role-Admin">
+	<classes>
+		<class name="com.systemax.selenium.testcases.UserRoleVetificationTestCase"/>		
+		<class name="com.systemax.selenium.testcases.CreateRoleResetPasswordOrderPlaceAdminApproveTestCase"/>
+		<class name="com.systemax.selenium.testcases.CreateRoleResetPasswordOrderPlaceAdminDenyTestCase"/>
+		<class name="com.systemax.selenium.testcases.UserRoleSearchByLastNameTestCase"/>
+		<class name="com.systemax.selenium.testcases.UserRoleSearchByAssignRoleTestCase"/>
+		<class name="com.systemax.selenium.testcases.UserRoleEditTestCase"/>
+<!-- 		<class name="com.systemax.selenium.testcases.UserRoleDeleteTestCase"/> commented as affected on other TCs Will execute in once in week_Sandesh 29dec23-->
+
+		<class name="com.systemax.selenium.testcases.CreateRoleResetPasswordOrderPlacePresentAtAdminOrderHistoryTestCase"/>
+		
+		 <class name="com.systemax.selenium.testcases.UserRoleEnabledAndDisabled_VerifyAccountLogin_TestCase"/>
+    <class name="com.systemax.selenium.testcases.UserRoleEditSpendingLimitTestCase"/>
+	</classes>
+</test> 
+
+<test name="PCS">
+	<classes>		
+		<class name="com.systemax.selenium.testcases.CancelOrderInPCSVerifyOrderStatusAtWebTestCase"/>
+		<class name="com.systemax.selenium.testcases.HoldOrderInPCSVerifyOrderStatusAtWebTestCase"/>
+		<class name="com.systemax.selenium.testcases.ReleaseOrderInPCSVerifyOrderStatusAtWebTestCase"/>
+		<class name="com.systemax.selenium.testcases.SuspendOrderInPCSVerifyOrderStatusAtWebTestCase"/>
+		
+		<class name="com.systemax.selenium.testcases.Pcs_QuoteCreation_Web_Orderplace_BU_CC_ExistingAdd_TestCase"/>
+	</classes>
+</test>
+
+<test name="BUG TC'S Module">
+	<classes>		
+		<class name="com.systemax.selenium.testcases.Bug_MyCartShopNowButtonNavigateToPreviousDisplayTestCase"/>
+	</classes>
+</test> 
+
+<test name="NewProducts">
+	<classes>		
+		<class name="com.systemax.selenium.testcases.NewProductsPage_SwipeCarasoule_AddToCart_PlaceOrder_TestCase"/>
+	</classes>
+</test>
+
+<!-- <test name="Module"> -->
+<!-- 	<classes>		 -->
+<!-- 		<class name="com.systemax.selenium.testcases."/> -->
+<!-- 	</classes> -->
+<!-- </test> -->  
+
+
+<test name="New Tcs">
+	<classes> 	
+	
+ 		
+	
+	
+	<class name="com.systemax.selenium.testcases.HomePage_RecommCarousle_AddToList_RepeatGuest_ForgotPwd_Validation_TestCase"/>
+	<class name="com.systemax.selenium.testcases.RepeatGuest_BU_WithoutCredentials_ForgotPwd_ValidationMsgTestCase"/>
+	<class name="com.systemax.selenium.testcases.GuestUser_OrderPlace_Business_CC_PasswordReqValidations_TestCase"/>
+	<class name="com.systemax.selenium.testcases.SearchResultPage_AddToList_TestCase"/>
+	<class name="com.systemax.selenium.testcases.SearchResultPage_WriteAReviewRedirectionToPDP_TestCase"/>
+	<class name="com.systemax.selenium.testcases.SearchResultPage_LeftNavigationMultipleFilters_TestCase"/>
+	<class name="com.systemax.selenium.testcases.SearchResultPage_SortByFunctionality_TestCase"/>
+	<class name="com.systemax.selenium.testcases.Search_CampaignKey_AddToCart_PlaceOrder_TestCase"/>
+	<class name="com.systemax.selenium.testcases.Search_SelectRandomKeyword_AddToCart_PlaceOrder_TestCase"/>
+	<class name="com.systemax.selenium.testcases.Search_CategorySection_SelectRandomCat_RedirectionToCatPage_TestCase"/>
+	<class name="com.systemax.selenium.testcases.QuoteCreation_BU_VerifyStandardShippingOptions_TestCase"/>
+	<class name="com.systemax.selenium.testcases.HomePage_NavigateThroughQuickAcessSectionLinks_TestCase"/>
+	<class name="com.systemax.selenium.testcases.HomePage_TrackOrder_DetailsDownload_NonLoggedInUser_TestCase"/>
+	<class name="com.systemax.selenium.testcases.Checkout_BU_ForgotPassword_QuoteCreation_EmailLink_PlaceOrder_TestCase"/>
+
+	<class name="com.systemax.selenium.testcases.SearchProduct_PlpCompare_Print_TestCase"/>
+	<class name="com.systemax.selenium.testcases.ProductDetailsPage_Print_TestCase"/>
+		
+	<class name="com.systemax.selenium.testcases.PLPItemsImage_PriceChanges_on_Color_SelctionTestCase"/>
+	<class name="com.systemax.selenium.testcases.PCS_ChangeUserID_LoginWithUpdatedUserID_TestCase"/>
+	<class name="com.systemax.selenium.testcases.PCS_ChangeEmailID_LoginWithUpdatedEmailID_TestCase"/>
+	<class name="com.systemax.selenium.testcases.ProductDetailsPage_ReadReturnPolicyLink_TestCase"/>
+	<class name="com.systemax.selenium.testcases.OrderHistory_BU_Download_TestCase"/>
+<!-- 	<class name="com.systemax.selenium.testcases.AccountMgmt_BU_Invoices_PayNowOrViewInvoiceHistoryCTA_TestCase"/> this CTA not available -->
+   
+<!--     <class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_Existing_ShipAdd_AddWarranty_TestCase"/> Warranty section not present in Canada-->
+<!-- 	<class name="com.systemax.selenium.testcases.OrderPlace_BU_CC_Existing_ShipAdd_RemoveWarranty_TestCase"/> Warranty section not present in Canada-->
+<!-- 	<class name="com.systemax.selenium.testcases.OrderPlace_Contractual_BU_CC_Existing_ShippAdd_TestCase"/> Price contract not available for canada-->
+ 	
+ 	
+  	
+	
+<!-- 		<class name="com.systemax.selenium.testcases.OrderPlace_VerifyAddaddressWithFreightCarrier_UPSItemTestCase"/> freight carrier option not availble for CA env._sandesh1apr2024-->
+<!-- 		<class name="com.systemax.selenium.testcases.Checkout_BU_CC_RemoveFreeShippingItem_VerifyOrderSummeryTestCase"/> Free shipping option not present for ca _sandesh13mar2024	 -->
+<!-- 			<class name="com.systemax.selenium.testcases.OrderPlace_BU_ExpiredCC_AutoReorder_Existing_ShipAddTestCase"/> Auto reorder not available for CA-->
+<!-- 			<class name="com.systemax.selenium.testcases.OrderPlace_CU_ExpiredCC_AutoReorder_Existing_ShipAddTestCase"/> Auto reorder not available for CA-->	
+	</classes>	
+</test>
+
+<test name="Cleanup"> 
+	<classes>
+		<class name="com.systemax.selenium.testcases.AccountMgmtAddressDeleteAllTestCase"/>
+<!--  USAOnlyTC  24 July 23 -->
+	<class name="com.systemax.selenium.testcases.AccountMgmtCreditCardDeleteAllTestCase"/> 	
+<!-- 	disabled as Adding New Card has some issue Parag_21Sept23	 -->
+		<class name="com.systemax.selenium.testcases.AccountMgmtShoppingListDeleteAllTestCase"/>
+         <class name="com.systemax.selenium.testcases.AccountMgmt_CU_AddressDeleteAllTestCase"/>      
+	</classes>
+</test> 
+
+</suite> 

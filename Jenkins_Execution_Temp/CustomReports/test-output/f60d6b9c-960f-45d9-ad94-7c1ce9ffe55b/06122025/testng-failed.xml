@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Customized Test Suite]">
+  <test thread-count="5" name="OrderPlacement(failed)">
+    <classes>
+      <class name="com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase">
+        <methods>
+          <include name="OrderPlace_Business_CC_New_ShipAdd"/>
+          <include name="tearDownOrderPlace_Business_CC_New_ShipAddTestCase"/>
+          <include name="onTestFailure"/>
+        </methods>
+      </class> <!-- com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase -->
+    </classes>
+  </test> <!-- OrderPlacement(failed) -->
+</suite> <!-- Failed suite [Customized Test Suite] -->

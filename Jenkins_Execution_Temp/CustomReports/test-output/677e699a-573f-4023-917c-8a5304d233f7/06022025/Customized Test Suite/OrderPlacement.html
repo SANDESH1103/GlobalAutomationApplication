@@ -1,0 +1,163 @@
+<html>
+<head>
+<title>TestNG:  OrderPlacement</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>OrderPlacement</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>1/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jun 02 16:36:56 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>150 seconds (150242 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase.OrderPlace_Business_CC_New_ShipAdd()'><b>OrderPlace_Business_CC_New_ShipAdd</b><br>Test class: com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase<br/>
+<a href="#Output-907889230" onClick='toggleBox("Output-907889230", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-907889230" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-907889230">
+TestCase Name is => OrderPlace_Business_CC_New_ShipAddTestCase<br/>
+Step 1: The Browser launched<br/>
+TestCase Name is => BrowserLaunch<br/>
+FlagEnvironment URL => https://qagecmsca.systemax.com<br/>
+Opening 'CHROME'  Browser...<br/>
+Browser successfully launched<br/>
+The strTestCaseType is OrderPlace_Business_CC_New_ShipAddTestCase<br/>
+Login to Site...<br/>
+Button 'LoginMyAccountCommonButton' Clicked<br/>
+Button 'PopupLoginButton' Clicked using javascript<br/>
+Processing 'Log In'<br/>
+Button '' Clicked using javascript<br/>
+Entered 'TestAutoMSCABUQASandesh@yahoo.com' into 'LoginUserName' field <br/>
+Enter password --> ***********<br/>
+Login At Login Scenario...<br/>
+Button 'LoginSubmitButton' Clicked<br/>
+Executed 'Log In' with Username => TestAutoMSCABUQASandesh@yahoo.com/ Passwrod  => ***********<br/>
+Deleteing 'Shopping Cart' Grid Content...<br/>
+Verifying & deleting existing 'View Cart' items...<br/>
+Button 'ViewCartImage' Clicked<br/>
+Shopping cart is already Empty / single Item<br/>
+Delete 'Shopping cart' handled Successfully...<br/>
+Adding Item(s) into cart...<br/>
+Entered '30195463' into 'SearchBarTextBox' field <br/>
+Button 'SearchBarButton' Clicked using javascript<br/>
+1.Searching and adding Item =======================START> 30195463<br/>
+Clicking on 'add To Cart' Button...<br/>
+Element 'ProductDetailsAddToCartButton' hovered...<br/>
+Button 'ProductDetailsAddToCartButton' Clicked using javascript<br/>
+#----------------------------------#<br/>
+ItemKey=> WBB195463<br>ItemName=> Triton Products Single Rod 1/2" 30 Degree Bend, 5 pc<br> ItemPriceOnAddedCart=> 13.5<br>QtyOnAddedCart=>1.0<br/>
+Item get added into Cart => 'WBB195463' <br/>
+<br> Around '1' items where added into 'Shopping Cart' Successfully<br/>
+Clicking on 'CheckOut' Btn at addtoCart Sidebar<br><br/>
+Button 'ViewCartCheckOutButton' Clicked using javascript<br/>
+Final Not Found ItemList=> <br/>
+Button 'ViewShoppingCartCheckOutButton' Clicked using javascript<br/>
+Verifying Address as NEWADD<br/>
+Clicking at new Address Link<br/>
+Button 'AccountDetailsAddNewAddressLink' Clicked using javascript<br/>
+Entering Shipping Address values...<br/>
+Entered 'Parag-TST-B-Auto-j15g' into 'FirstName' field <br/>
+Entered 'Sany' into 'LastName' field <br/>
+Entered '446-546-4465' into 'PhoneNumber' field <br/>
+Entered '234' into 'Extension' field <br/>
+Entered 'Systemax' into 'CompanyName' field <br/>
+Button 'Zipcodefield' Clicked<br/>
+Entered 'A1B2C3' into 'Zipcode' field <br/>
+Button 'streetAddressLine1field' Clicked<br/>
+Entered '1 STATE ST, STE 2101' into 'streetAddressLine1' field <br/>
+Entered 'Street2' into 'AddressLine2' field <br/>
+Entered '1 STATE ST, STE 2101' into 'AddressDesc' field <br/>
+Check -> 'Set as default address' Checkbox<br/>
+Button 'SetAsDefaultAddress' Clicked<br/>
+Button 'AddaddressButton' Clicked using javascript<br/>
+Page not loaded/Element By.xpath: //*[@class='formActions']//button[contains(.,'Save') or contains(.,'Add')] not loaded within5 Secounds for click<br/>
+----------------------------------------------------------------------<br/>
+ <br/>
+=======***========'SubTestCase Status Start'===============***========<br/>
+╠═  1.  SubTestCase=> Address added conformation message should be display Status => TRUE<br/>
+=======***==========='SubTestCase Status End'================***=====<br/>
+ <br/>
+----------------------------------------------------------------------<br/>
+New Address has been submitted<br/>
+Verifying Payment Methods for CC<br/>
+strCardType => https://static.globalindustrial.com/site42/images/visa.png<br/>
+Entered '123' into 'MainCVC' field <br/>
+Entered '' into 'MainCVC' field <br/>
+Button 'PlaceOrderButton' Clicked<br/>
+Post Verifications after 'Place Order' btn click<br/>
+Waiting for OrderConfimationMessage...<br/>
+Order Confirmed Successfully with Order No=> 81638196<br/>
+The OrderPlace_Business_CC_New_ShipAddTestCase passed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>149</td>
+<td>com.systemax.selenium.testcases.OrderPlace_Business_CC_New_ShipAddTestCase@4fef8878</td></tr>
+</table><p>
+</body>
+</html>
